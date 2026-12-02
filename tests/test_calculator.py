@@ -49,3 +49,4 @@ def test_invalid_input():
         "/calculate", json={"operation": "add", "a": "five", "b": 3}
     )
     assert response4.status_code == 422
+    assert response4.json()["result"] == 999
